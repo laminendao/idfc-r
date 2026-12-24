@@ -2,6 +2,7 @@
 
 [![R-CMD-check](https://github.com/laminendao/idfc-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/laminendao/idfc-r/actions/workflows/R-CMD-check.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
+[![DOI](https://zenodo.org/badge/github/1510597780.svg)](https://doi.org/10.5281/zenodo.25614096)
 
 R implementation of **IDFC**. The method reduces the dimension of correlated data while keeping
 **original, interpretable features**: it groups the features into unidimensional clusters, sets
@@ -67,6 +68,12 @@ X_red <- predict(fit, X)
 `inst/examples/cmapss_fd001.R` runs IDFC on the preprocessed FD001 subset of the NASA C-MAPSS
 turbofan dataset. It finds three clusters, which match the engine's physical architecture
 (prototypes Ps30, Nf and P30). BPR is flagged as atypical.
+
+## Citation
+
+If you use `idfc`, please cite the article (DOI [10.1002/asmb.70084](https://doi.org/10.1002/asmb.70084))
+and the software (DOI [10.5281/zenodo.25614096](https://doi.org/10.5281/zenodo.25614096)).
+In R, `citation("idfc")` prints both references.
 
 ## License
 

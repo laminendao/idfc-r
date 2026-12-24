@@ -18,5 +18,6 @@ bibentry(
   year = "2026",
   note = "R package version 0.1.0",
   url = "https://github.com/laminendao/idfc-r",
+  doi = "10.5281/zenodo.25614096",
   header = "To cite the R package, please use:"
 )
