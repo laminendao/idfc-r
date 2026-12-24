@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the article below."
+title: "idfc: Interpretable Divisive Feature Clustering in R"
+type: software
+version: 0.1.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/laminendao/idfc-r"
+abstract: >-
+  R implementation of Interpretable Divisive Feature Clustering (IDFC). The method
+  groups correlated features into unidimensional clusters (VARCLUS initialisation
+  followed by CLV refinement with the K+1 strategy), sets aside atypical features,
+  and keeps one interpretable prototype feature per cluster. Results are identical
+  to the Python package idfc-py.
+keywords:
+  - feature clustering
+  - VARCLUS
+  - CLV
+  - dimensionality reduction
+  - explainable AI
+  - predictive maintenance
+authors:
+  - family-names: Ndao
+    given-names: Mouhamadou Lamine
+    affiliation: "Conservatoire National des Arts et Métiers (CNAM)"
+preferred-citation:
+  type: article
+  title: "Explainable Remaining Useful Life Prediction Using Interpretable Divisive Feature Clustering"
+  authors:
+    - family-names: Ndao
+      given-names: Mouhamadou Lamine
+    - family-names: Youness
+      given-names: Genane
+    - family-names: Niang
+      given-names: Ndèye
+    - family-names: Saporta
+      given-names: Gilbert
+  journal: "Applied Stochastic Models in Business and Industry"
+  volume: 42
+  year: 2026
+  doi: "10.1002/asmb.70084"

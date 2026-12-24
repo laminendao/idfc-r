@@ -1,0 +1,22 @@
+bibentry(
+  bibtype = "Article",
+  title = "Explainable Remaining Useful Life Prediction Using Interpretable Divisive Feature Clustering",
+  author = c(person("Mouhamadou Lamine", "Ndao"), person("Genane", "Youness"),
+             person("Ndèye", "Niang"), person("Gilbert", "Saporta")),
+  journal = "Applied Stochastic Models in Business and Industry",
+  year = "2026",
+  volume = "42",
+  pages = "e70084",
+  doi = "10.1002/asmb.70084",
+  header = "To cite the IDFC method, please use:"
+)
+
+bibentry(
+  bibtype = "Manual",
+  title = "idfc: Interpretable Divisive Feature Clustering",
+  author = person("Mouhamadou Lamine", "Ndao"),
+  year = "2026",
+  note = "R package version 0.1.0",
+  url = "https://github.com/laminendao/idfc-r",
+  header = "To cite the R package, please use:"
+)

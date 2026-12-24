@@ -4,3 +4,4 @@
 ^README\.md$
 ^\.github$
 ^notebooks$
+^CITATION\.cff$
