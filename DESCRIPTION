@@ -1,0 +1,22 @@
+Package: idfc
+Type: Package
+Title: Interpretable Divisive Feature Clustering
+Version: 0.1.0
+Authors@R: person("Mouhamadou Lamine", "Ndao", email = "mlndao@outlook.com",
+    role = c("aut", "cre", "cph"))
+Description: Unsupervised selection of interpretable features in correlated data.
+    Features are grouped into unidimensional clusters by a divisive VARCLUS-type
+    initialisation followed by the CLV partitioning algorithm with the K+1 strategy,
+    which sets aside atypical features. One original feature (prototype) is kept per
+    cluster. Method described in Ndao, Youness, Niang and Saporta (2026)
+    <doi:10.1002/asmb.70084>.
+License: MIT + file LICENSE
+URL: https://github.com/laminendao/idfc-r
+BugReports: https://github.com/laminendao/idfc-r/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats
+Suggests: testthat (>= 3.0.0), ClustVarLV
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
